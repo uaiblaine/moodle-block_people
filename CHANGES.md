@@ -4,6 +4,21 @@ moodle-block_people
 Changes
 -------
 
+### Unreleased
+
+* 2027-01-01 - Align README.md and SECURITY.md with our organization's revised documentation standards.
+
+### v5.3-r3
+
+* 2026-11-15 - Improvement: Escape the user full names in the block output.
+* 2026-11-15 - Documentation: Document the direct write to the core block_positions table in the "Reset visibility" setting and add a corresponding check to UPGRADE.md.
+
+### v5.3-r2
+
+* 2026-10-29 - Bugfix: Make the "Reset visibility" setting work on all database types and show the error notification if resetting fails.
+* 2026-10-29 - Tests: Add PHPUnit test for resetting the visibility of all People blocks.
+* 2026-10-29 - Code quality: Require course/lib.php explicitly before calling course_can_view_participants().
+
 ### v5.3-r1
 
 * 2026-10-05 - Prepare compatibility for Moodle 5.3.
